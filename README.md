@@ -43,7 +43,7 @@ Métodos e ferramentas com que trabalho e estudo, por área.
 | Dados | SQL, PostgreSQL, SQLite, IndexedDB, Excel |
 | Integrações | APIs REST, JSON, Swagger (OpenAPI), Postman |
 | Automação | RPA, Power Automate, BPMS e low-code, leitura de PDF e OCR local (pdf.js, Tesseract, RapidOCR) |
-| Inteligência artificial | Claude, Claude Code, Google Antigravity |
+| Inteligência artificial | Instruções (prompts) com contexto, exemplos e limites, conferência das respostas, erros transformados em regras e testes. Ferramentas: Claude, Claude Code, Google Antigravity |
 | Documentação | Escrita técnica, manuais, MediaWiki, Confluence, Notion |
 | Serviços e estimativa | ITIL 4, conceitos de ITSM (Assyst, ServiceNow), pontos de função |
 | Segurança e normas | Fundamentos de cibersegurança, LGPD, menor privilégio, normas do CNJ sobre tecnologia e IA |

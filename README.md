@@ -1,14 +1,18 @@
 # Olá, eu sou o Ikaro Farache
 
-Trabalho com rotina judicial e desenvolvo automações para ela. Transformo processos de trabalho em requisitos, regras claras e testes, com atenção à LGPD e à segurança da informação.
+Analiso processos de trabalho e transformo o que encontro em requisitos, regras claras, protótipos e testes. Minha experiência vem da rotina judicial, onde também desenvolvo automações, com atenção à LGPD e à segurança da informação.
 
 Sou graduado em Cibersegurança e técnico em Informática.
 
-## Projeto em destaque
+## Projetos em destaque
 
 **[eAutus: estudo de caso](https://github.com/ikarofarache/eautus-estudo-de-caso)**
 
 Extensão de navegador que reúne o acervo de uma unidade judicial e mostra os processos parados. O estudo conta o problema, as regras, os 76 testes automatizados, os cuidados com privacidade e como usei IA no desenvolvimento.
+
+**[Agenda de audiências: análise de requisitos](https://github.com/ikarofarache/agenda-de-audiencias-requisitos)**
+
+Estudo de caso fictício, do problema à homologação. Reúne processo em BPMN, regras de negócio, histórias de usuário com critérios em Gherkin, modelo de dados, protótipo navegável e matriz de rastreabilidade.
 
 ## Outras ferramentas que desenvolvi
 

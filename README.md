@@ -14,6 +14,10 @@ Extensão de navegador que reúne o acervo de uma unidade judicial e mostra os p
 
 Estudo de caso fictício, do problema à homologação. Reúne processo em BPMN, regras de negócio, histórias de usuário com critérios em Gherkin, modelo de dados, protótipo navegável e matriz de rastreabilidade.
 
+**[Trocas e devoluções: análise de requisitos](https://github.com/ikarofarache/trocas-e-devolucoes-requisitos)**
+
+Estudo de caso fictício de uma loja online. Mostra o que o sistema pode resolver sozinho e o que ainda precisa de uma pessoa, com processo em BPMN, tabela de decisão, critérios em Gherkin, contrato de API em OpenAPI, modelo em PostgreSQL e protótipo.
+
 ## Outras ferramentas que desenvolvi
 
 Fazem parte do mesmo conjunto do eAutus. São extensões de navegador independentes, não são produtos oficiais de tribunal nem do CNJ, e nenhuma assina documentos.

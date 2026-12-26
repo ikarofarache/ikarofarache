@@ -6,6 +6,10 @@ Sou graduado em Cibersegurança e técnico em Informática.
 
 ## Projetos em destaque
 
+**[Trocas e devoluções: análise de requisitos](https://github.com/ikarofarache/trocas-e-devolucoes-requisitos)**
+
+Estudo de caso fictício de uma loja online. Mostra o que o sistema pode resolver sozinho e o que ainda precisa de uma pessoa, com processo em BPMN, tabela de decisão, critérios em Gherkin, contrato de API em OpenAPI, modelo em PostgreSQL e protótipo.
+
 **[eAutus: estudo de caso](https://github.com/ikarofarache/eautus-estudo-de-caso)**
 
 Extensão de navegador que reúne o acervo de uma unidade judicial e mostra os processos parados. O estudo conta o problema, as regras, os 76 testes automatizados, os cuidados com privacidade e como usei IA no desenvolvimento.
@@ -13,10 +17,6 @@ Extensão de navegador que reúne o acervo de uma unidade judicial e mostra os p
 **[Agenda de audiências: análise de requisitos](https://github.com/ikarofarache/agenda-de-audiencias-requisitos)**
 
 Estudo de caso fictício, do problema à homologação. Reúne processo em BPMN, regras de negócio, histórias de usuário com critérios em Gherkin, modelo de dados, protótipo navegável e matriz de rastreabilidade.
-
-**[Trocas e devoluções: análise de requisitos](https://github.com/ikarofarache/trocas-e-devolucoes-requisitos)**
-
-Estudo de caso fictício de uma loja online. Mostra o que o sistema pode resolver sozinho e o que ainda precisa de uma pessoa, com processo em BPMN, tabela de decisão, critérios em Gherkin, contrato de API em OpenAPI, modelo em PostgreSQL e protótipo.
 
 ## Outras ferramentas que desenvolvi
 
